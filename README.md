@@ -1,20 +1,49 @@
-# Meeram Zakrya — Student Portfolio
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Lab 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-**Course:** CS181L — Application of ICT  
-**Student:** Meeram Zakrya  
-**Roll Number:** 12604269  
-**Class/Section:** BSESS-I-A
+    <h1>JavaScript St<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Lab 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-## About
-A responsive personal portfolio website introducing my studies, skills, interests and learning goals as an Embedded System Security student.
+    <h1>JavaScript Student Tasks</h1>
 
-## Files
-- `index.html` — page structure and content
-- `style.css` — layout, colours and mobile styling
-- `script.js` — working dark/light theme switch and learning-motto button
+    <p id="status">JavaScript is ready.</p>
+    <button id="changeButton">Click Me</button>
 
-## Run locally
-Open `index.html` in a web browser. Use the navigation links and click the two buttons to test the JavaScript features.
+    <h2>Simple Marks Calculator</h2>
 
-## Publish with GitHub Pages
-Create an empty public GitHub repository, then run the Git commands provided in the lab instructions from this folder. On GitHub, select **Settings → Pages → Deploy from a branch → main → /(root)** and save.
+    <input type="number" id="firstMarks" placeholder="First Marks">
+    <input type="number" id="secondMarks" placeholder="Second Marks">
+
+    <button id="addButton">Add Marks</button>
+
+    <p id="total">Total will appear here.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>udent Tasks</h1>
+
+    <p id="status">JavaScript is ready.</p>
+    <button id="changeButton">Click Me</button>
+
+    <h2>Simple Marks Calculator</h2>
+
+    <input type="number" id="firstMarks" placeholder="First Marks">
+    <input type="number" id="secondMarks" placeholder="Second Marks">
+
+    <button id="addButton">Add Marks</button>
+
+    <p id="total">Total will appear here.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
